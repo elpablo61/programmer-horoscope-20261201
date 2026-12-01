@@ -7,7 +7,7 @@ import { join } from "node:path";
 // The entry: a horoscope that sounds real until the last few words.
 // One named reviewer, one exact time, one quoted comment — no explanation.
 const LINE =
-  "Your stars say a senior reviewer will approve your PR this week \u2014 Agus, at 23:47, with one comment: 'lgtm, please rebase.'";
+  "Your stars were written by a cron job at 03:14 that has failed silently for 41 days \u2014 tonight, Agus restarts it, and your fate finally deploys.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "out";
 mkdirSync(outDir, { recursive: true });
